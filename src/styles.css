@@ -1,0 +1,274 @@
+body{
+    font-family: Arial, sans-serif;
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+h1{
+    text-align: center;
+    color: #25D366;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+button {
+    width: 104.5%;
+    padding: 12px;
+    background-color: #25D366;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1fb855;
+}
+
+#status {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.success {
+    display: block;
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.error {
+    display: block;
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+th,td{
+    text-align: center;
+    vertical-align: middle;  
+    padding:7px;
+    border-width: medium;
+}
+
+#pagination {
+  display: flex;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+#pagination button {
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 26px;
+  border: 1px solid #ccc;
+  background: #52e260;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 14px;
+  color:#000000;
+}
+
+#pagination button:hover:not(:disabled) {
+  background: #40b24c;
+}
+
+#pagination button:disabled {
+  background: #e9ecef;
+  color: #000000;
+  cursor: not-allowed;
+}
+
+#pagination button:first-child,
+#pagination button:last-child {
+  min-width: 26px;
+  height: 26px;
+  font-size: 12px;
+  padding: 0;
+}
+
+#paginationNotSent {
+  display: flex;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+#paginationNotSent button {
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 26px;
+  border: 1px solid #ccc;
+  background: #52e260;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 14px;
+  color:#000000;
+}
+
+#paginationNotSent button:hover:not(:disabled) {
+  background: #f0f0f0;
+}
+
+#paginationNotSent button:disabled {
+  background: #e9ecef;
+  color: #000000;
+  cursor: not-allowed;
+}
+
+#paginationNotSent button:first-child,
+#paginationNotSent button:last-child {
+  min-width: 26px;
+  height: 26px;
+  font-size: 12px;
+  padding: 0;
+}
+
+#tableTop{
+    background-color: #52e260;
+    color:rgb(66, 65, 65)
+}
+
+#tableStruct{
+    border-style: solid;
+    border-color: black;
+    border-collapse: collapse;
+}
+
+#resendStatus {
+  display: none;
+  padding: 12px 20px;
+  margin: 15px 0;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+#resendStatus.success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+#resendStatus.error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+#hapusPesan{
+  background-color: rgb(248, 39, 39);
+  max-width: 30%;
+}
+
+#deleteFrom{
+  margin-bottom: 10px;
+}
+
+#deleteTo{
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+#pageNumber{
+  display:flex;
+  gap:8px;
+  font-family:'Courier New', Courier, monospace;
+  font-weight: bold;
+  background-color: #6df8a0;
+  justify-content: center;
+  margin:15px auto;
+  align-items: center;
+  padding:4px 12px;
+  border-radius: 8px;
+  width:fit-content;
+}
+
+#pageNumber h5 {
+  margin: 0;
+  line-height: 1.2;
+}
+
+#pageNumberNotSent{
+  display:flex;
+  gap:8px;
+  font-family:'Courier New', Courier, monospace;
+  font-weight: bold;
+  background-color: #6df8a0;
+  justify-content: center;
+  margin:15px auto;
+  align-items: center;
+  padding:4px 12px;
+  border-radius: 8px;
+  width:fit-content;
+}
+
+#pageNumberNotSent h5 {
+  margin: 0;
+  line-height: 1.2;
+}
+
+td.pesanTerkirim {
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+td.pesanTidakTerkirim {
+  max-width: 248px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#connectionStatus {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 20px;
+  background-color: #f0f0f0;
+  margin-bottom: 20px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+#connectionStatus.connected {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+#connectionStatus.disconnected {
+  background-color: #f8d7da;
+  color: #721c24;
+}
